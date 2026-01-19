@@ -1,0 +1,113 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Verdana, sans-serif;
+}
+
+body{
+    background:#f2f1f7;
+    color:#003366; /* Bleu nuit léger */
+}
+
+
+header{
+    text-align:center;
+    padding:20px;
+    border-bottom:2px solid #2d3ea0;
+    background-color: #003366;
+}
+header h1{
+    color:#dfe0e6;
+    font-size:2rem;
+}
+
+/* HERO (demi haut de page) */
+.hero{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:20px;
+    padding:40px 20px;
+    flex-wrap:wrap;
+}
+.hero img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    border:4px solid #2d3ea0;
+    object-fit:cover;
+}
+.intro{
+    max-width:500px;
+}
+.intro h2{
+    font-size:1.5rem;
+    color:#2d3ea0;
+    margin-bottom:8px;
+}
+.intro p{
+    font-size:1rem;
+    line-height:1.4rem;
+}
+
+/* BOUTONS MENU */
+.menu{
+    text-align:center;
+    margin:30px auto 50px;
+}
+.btn{
+    display:inline-block;
+    margin:8px;
+    padding:10px 22px;
+    border:2px solid #2d3ea0;
+    border-radius:6px;
+    color:#1e90ff;
+    text-decoration:none;
+    font-weight:bold;
+    transition:transform .25s, background .25s, color .25s;
+}
+.btn:hover{
+    background:#2d3ea0;
+    color:white;
+    transform:translateY(-3px);
+}
+.social-bar {
+    position: fixed;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Icône simple & propre */
+.social-bar a {
+    width: 40px;
+    height: 40px;
+    background: #2d3ea0;   /* Bleu clair */
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 8px;     /* Légèrement arrondi */
+    transition: 0.25s ease;
+}
+
+
+.social-bar a:hover {
+    background: #2d3ea0;   /* Bleu un peu plus foncé */
+    transform: scale(1.08);
+}
+footer {
+    text-align: center;
+    margin-top: 40px;
+    padding-top: 15px;
+    border-top: 1px solid #ccc;
+    color: #2d3ea0;
+    font-size: 14px;
+}

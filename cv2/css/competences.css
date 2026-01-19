@@ -1,0 +1,75 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Verdana, sans-serif;
+}
+
+/* PAGE */
+body{
+    background:#f2f1f7;
+    color:#003366;
+    padding:20px;
+}
+
+/* HEADER */
+.page-header{
+    text-align:center;
+    margin-bottom:30px;
+    position:relative;
+}
+
+.page-header h1{
+    font-size:2.2rem;
+    color:#004aad;
+    margin-bottom:10px;
+}
+
+.back-btn{
+    position:absolute;
+    left:15px;
+    top:5px;
+    
+    text-decoration:none;
+    color:#004aad;
+    font-weight:bold;
+    font-size:1.1rem;
+    transition:transform .2s;
+}
+.back-btn:hover{
+    transform:translateX(-4px);
+}
+
+/* SECTION LISTE */
+.content{
+    display:flex;
+    justify-content:center;
+}
+
+.large-list ul{
+    list-style:none;
+    width:75%;
+    max-width:650px;
+    margin:auto;
+    padding:0;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+/* STYLE DES BLOCS COMPETENCES */
+.large-list li{
+    background:#e6f3ff; /* bleu très pâle */
+    border-left:6px solid #004aad;
+    padding:15px 18px;
+    border-radius:6px;
+    font-size:1.2rem;
+    font-weight:500;
+    transition:transform .25s, box-shadow .25s;
+}
+
+.large-list li:hover{
+    transform:translateY(-4px);
+    box-shadow:0 4px 12px rgba(30,144,255,0.35);
+}

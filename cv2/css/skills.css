@@ -1,0 +1,33 @@
+/* CADRE UNIQUE CENTRÉ */
+.large-list{
+    background:#f2f1f7;         
+    border:2px solid #1e90ff;
+    border-radius:10px;
+    width:85%;
+    max-width:650px;
+    margin:0 auto;              
+    padding:30px 25px;
+    text-align:center;
+    transition:0.3s;
+}
+
+/* LISTE */
+.large-list ul{
+    list-style:none;
+    padding:0;
+}
+
+/* Skills regroupés */
+.large-list li{
+    font-size:1.25rem;
+    font-weight:500;
+    line-height:1.6rem;   /* Resserre l’espace */
+    padding:5px 0;        /* Très léger espace interne */
+    color:#003366;
+}
+
+/* Effet hover sur le bloc entier */
+.large-list:hover{
+    transform:translateY(-4px);
+    box-shadow:0 4px 15px rgba(30,144,255,0.25);
+}

@@ -1,0 +1,90 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Verdana, sans-serif;
+}
+
+/* PAGE */
+body{
+    background:#f2f1f7;
+    color:#003366; /* bleu foncé doux */
+    padding:20px;
+}
+
+/* HEADER */
+.page-header{
+    text-align:center;
+    margin-bottom:30px;
+    
+}
+
+.page-header h1{
+    font-size:2.2rem;
+    color:#004aad;
+    margin-bottom:10px;
+}
+
+.back-btn{
+    position:absolute;
+    left:15px;
+    top:5px;
+    text-decoration:none;
+    color:#004aad;
+    font-weight:bold;
+    font-size:1.1rem;
+    transition:transform .2s;
+}
+.back-btn:hover{
+    transform:translateX(-4px);
+}
+
+/* pour qu ils sont verticale*/
+.timeline{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:25px;
+    margin-top:10px;
+}
+
+/* CARTES */
+.timeline-item{
+    width:75%;
+    max-width:700px;
+    background:#e6f3ff; /* bleu très clair */
+    border-left:6px solid #004aad;
+    padding:18px 20px;
+    border-radius:6px;
+    transition:transform .3s, box-shadow .3s;
+}
+
+.timeline-item:hover{
+    transform:translateY(-4px);
+    box-shadow:0 4px 12px rgba(30,144,255,0.35);
+}
+
+/* les annes*/
+.timeline-item .year{
+    display:block;
+    font-size:1.6rem;
+    font-weight:bold;
+    color:#004aad;
+    margin-bottom:8px;
+}
+
+/* texte */
+.timeline-item p{
+    font-size:1.1rem;
+    line-height:1.35rem;
+}
+.zoomable {
+  transition: transform 0.3s;
+  cursor: pointer;
+}
+
+/* Quand agrandie */
+.zoomable.agrandie {
+  transform: scale(2); /* zoom x2 */
+}

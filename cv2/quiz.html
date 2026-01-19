@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Informatique</title>
+    <link rel="stylesheet" href="css/quiz.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Quiz Informatique</h1>
+    <a href="index.html" class="back-btn">← Retour</a>
+
+    <form id="quizForm">
+        <!-- Question 1 -->
+        <div class="question">
+            <p>1. Que signifie "IA" ?</p>
+            
+            <label><input type="radio" name="q1" value="a"> Interface Avancée</label>
+            <label><input type="radio" name="q1" value="c"> Information Algorithmique</label>
+            <label><input type="radio" name="q1" id="q1b" value="b"> Intelligence Artificielle</label>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="question">
+            <p>2. Quelle est la mémoire principale d’un ordinateur ?</p>
+            <label><input type="radio" name="q2" id="q2b" value="b"> RAM</label>
+            <label><input type="radio" name="q2" value="a"> SSD</label>
+            <label><input type="radio" name="q2" value="c"> HDD</label>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="question">
+            <p>3. Lequel est un langage de programmation ?</p>
+            
+            <label><input type="radio" name="q3" value="b"> Windows</label>
+            <label><input type="radio" name="q3" value="c"> HTML</label>
+            <label><input type="radio" name="q3" id="q3a" value="a"> Python</label>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="question">
+            <p>4. Qu’est-ce qu’un algorithme ?</p>
+            
+            <label><input type="radio" name="q4" value="b"> Une base de données</label>
+            <label><input type="radio" name="q4" id="q4a" value="a"> Une suite d’instructions</label>
+            <label><input type="radio" name="q4" value="c"> Un système d’exploitation</label>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="question">
+            <p>5. Quelle est la principale fonction de la CPU ?</p>
+            <label><input type="radio" name="q5" id="q5c" value="c"> Exécuter les instructions</label>
+            <label><input type="radio" name="q5" value="a"> Stocker les données</label>
+            <label><input type="radio" name="q5" value="b"> Afficher les images</label>
+        </div>
+
+        <!-- Question 6 -->
+        <div class="question">
+            <p>6. Qu’est-ce que le "cloud computing" ?</p>
+            <label><input type="radio" name="q6" id="q6b" value="b"> Services informatiques en ligne</label>
+            <label><input type="radio" name="q6" value="a"> Ordinateur portable</label>
+            <label><input type="radio" name="q6" value="c"> Carte mère</label>
+        </div>
+
+        <!-- Question 7 -->
+        <div class="question">
+            <p>7. Quel type de machine est spécialisé dans le calcul IA ?</p>
+            
+            <label><input type="radio" name="q7" value="b"> HDD</label>
+            <label><input type="radio" name="q7" value="c"> RAM</label>
+            <label><input type="radio" name="q7" id="q7a" value="a"> GPU</label>
+        </div>
+
+        <!-- Question 8 -->
+        <div class="question">
+            <p>8. Lequel est un système d’exploitation ?</p>
+            
+            <label><input type="radio" name="q8" value="a"> Java</label>
+            <label><input type="radio" name="q8" id="q8b" value="b"> Linux</label>
+            <label><input type="radio" name="q8" value="c"> Python</label>
+        </div>
+
+        <!-- Question 9 -->
+        <div class="question">
+            <p>9. Lequel n’est pas un langage web ?</p>
+            
+            <label><input type="radio" name="q9" value="a"> HTML</label>
+            <label><input type="radio" name="q9" id="q9c" value="c"> C++</label>
+            <label><input type="radio" name="q9" value="b"> CSS</label>
+        </div>
+
+        <!-- Question 10 -->
+        <div class="question">
+            <p>10. Qu’est-ce que Git ?</p>
+            
+            <label><input type="radio" name="q10" value="b"> Un langage de programmation</label>
+            <label><input type="radio" name="q10" value="c"> Un antivirus</label>
+            <label><input type="radio" name="q10" id="q10a" value="a"> Un système de gestion de versions</label>
+        </div>
+
+        <button type="button" onclick="calculerScore()">Valider</button>
+    </form>
+
+    <div id="result"></div>
+</div>
+
+<script src="script/quiz.js"></script>
+</body>
+</html>
